@@ -1,0 +1,310 @@
+{
+ "note": "vox-image-recovery.js: per-book ledger of lost-image recovery rounds (calls spent, subjects tried)",
+ "baseline": {
+  "beat-005": {
+   "subjectSha": "6961ed1f4309407b",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.251Z"
+  },
+  "beat-017": {
+   "subjectSha": "81dd6f7d40bf28b2",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-018": {
+   "subjectSha": "edeea682873a7c71",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-023": {
+   "subjectSha": "38146738f399fb6f",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-026": {
+   "subjectSha": "394a483b1e072791",
+   "cls": "RETRY",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-031": {
+   "subjectSha": "8044055753979aa2",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-035": {
+   "subjectSha": "2934bc3209a3f958",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-036": {
+   "subjectSha": "5faab9b16067ff05",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-037": {
+   "subjectSha": "0f61423a5fd1b4da",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-039": {
+   "subjectSha": "25cfbc989f2e1f9c",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-053": {
+   "subjectSha": "bcfdb7def0ddb1e8",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-059": {
+   "subjectSha": "3d7e5cd63f993e5f",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-063": {
+   "subjectSha": "4256edc261cd5dcb",
+   "cls": "REWRITE_TRIGGERS",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-073": {
+   "subjectSha": "5a6a5c37d362b9eb",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-081": {
+   "subjectSha": "3d5967c49ae5d3d4",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-102": {
+   "subjectSha": "82b937731fb028fb",
+   "cls": "SHORTEN",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-104": {
+   "subjectSha": "25d50d897a112ca0",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-107": {
+   "subjectSha": "220aa168f6d2bb6c",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-108": {
+   "subjectSha": "d9355e75cb5ee0e9",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-109": {
+   "subjectSha": "01d745473b284a49",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-110": {
+   "subjectSha": "ca323cf618ecce70",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-112": {
+   "subjectSha": "3db0658cc86a7c48",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-114": {
+   "subjectSha": "2a1f553bb7d37abb",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-119": {
+   "subjectSha": "8b2cd13687af7057",
+   "cls": "SHORTEN",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-135": {
+   "subjectSha": "d342066d5f213b0a",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-140": {
+   "subjectSha": "ae72570f9b567a90",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-145": {
+   "subjectSha": "59a93936a8900dbb",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-146": {
+   "subjectSha": "5bca724b1a627a25",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-168": {
+   "subjectSha": "bd487efbc246cf2c",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-173": {
+   "subjectSha": "64b85d7eddec4356",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-175": {
+   "subjectSha": "867eb71a9e7af720",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  },
+  "beat-188": {
+   "subjectSha": "fdcd7b18591ba6e4",
+   "cls": "REWRITE_COMPOSITION",
+   "at": "2026-12-01T14:43:31.253Z"
+  }
+ },
+ "rounds": [
+  {
+   "at": "2026-12-01T14:51:51.664Z",
+   "probe": false,
+   "beats": [
+    "beat-005",
+    "beat-017",
+    "beat-018",
+    "beat-023",
+    "beat-026",
+    "beat-031",
+    "beat-035",
+    "beat-036",
+    "beat-037",
+    "beat-039",
+    "beat-053",
+    "beat-059",
+    "beat-063",
+    "beat-073",
+    "beat-081",
+    "beat-102",
+    "beat-104",
+    "beat-107",
+    "beat-108",
+    "beat-109",
+    "beat-110",
+    "beat-112",
+    "beat-114",
+    "beat-119",
+    "beat-135",
+    "beat-140",
+    "beat-145",
+    "beat-146",
+    "beat-168",
+    "beat-173",
+    "beat-175",
+    "beat-188"
+   ],
+   "maxCalls": 60,
+   "calls": 48,
+   "results": {
+    "beat-005": "ok",
+    "beat-017": "ok",
+    "beat-018": "ok",
+    "beat-023": "ok",
+    "beat-026": "ok",
+    "beat-031": "ok",
+    "beat-035": "ok",
+    "beat-036": "failed",
+    "beat-037": "ok",
+    "beat-039": "ok",
+    "beat-053": "failed",
+    "beat-059": "failed",
+    "beat-063": "failed",
+    "beat-073": "ok",
+    "beat-081": "ok",
+    "beat-102": "ok",
+    "beat-104": "failed",
+    "beat-107": "ok",
+    "beat-108": "ok",
+    "beat-109": "ok",
+    "beat-110": "ok",
+    "beat-112": "ok",
+    "beat-114": "ok",
+    "beat-119": "ok",
+    "beat-135": "ok",
+    "beat-140": "ok",
+    "beat-145": "ok",
+    "beat-146": "failed",
+    "beat-168": "ok",
+    "beat-173": "ok",
+    "beat-175": "ok",
+    "beat-188": "failed"
+   },
+   "subjectSha": {
+    "beat-005": "f94a554ac2dc6009",
+    "beat-017": "e2926626faffec58",
+    "beat-018": "5a4d9e9ae70f21e9",
+    "beat-023": "c6bce5e0b95d81e5",
+    "beat-026": "394a483b1e072791",
+    "beat-031": "3736b9e632a6a146",
+    "beat-035": "7b359bf1fbee9449",
+    "beat-036": "8a533248a5883da8",
+    "beat-037": "29c08823063ab20c",
+    "beat-039": "727a572c8db72187",
+    "beat-053": "75fe3e3e5d243807",
+    "beat-059": "1e31f0858cb4ec3e",
+    "beat-063": "9e43809366127b79",
+    "beat-073": "64623c2cbcd02e0a",
+    "beat-081": "68f72cae32e57f77",
+    "beat-102": "0d4fafba87bf33fd",
+    "beat-104": "deb43fb5e85547e3",
+    "beat-107": "b8f2f57cc15459d2",
+    "beat-108": "930c11cc4133faf5",
+    "beat-109": "e75daf46377a9152",
+    "beat-110": "ac233273801b0419",
+    "beat-112": "4a5b0a7f6dcc238f",
+    "beat-114": "4a7574788e50a7cf",
+    "beat-119": "1c3c7051adb24428",
+    "beat-135": "53eeb55f1dc03994",
+    "beat-140": "6cb7ef146650b0da",
+    "beat-145": "4591c1ab7e68124c",
+    "beat-146": "038f8b8c8637bd38",
+    "beat-168": "3026c6990ef06ed7",
+    "beat-173": "11f39f9c6c82264a",
+    "beat-175": "c3705a139fe6909a",
+    "beat-188": "d5959f80f1437604"
+   },
+   "makeBookExit": 0
+  },
+  {
+   "at": "2026-12-01T15:31:35.548Z",
+   "probe": false,
+   "beats": [
+    "beat-036",
+    "beat-053",
+    "beat-059",
+    "beat-063",
+    "beat-104",
+    "beat-146",
+    "beat-188"
+   ],
+   "maxCalls": 12,
+   "calls": 7,
+   "results": {
+    "beat-036": "ok",
+    "beat-053": "ok",
+    "beat-059": "ok",
+    "beat-063": "ok",
+    "beat-104": "ok",
+    "beat-146": "ok",
+    "beat-188": "ok"
+   },
+   "subjectSha": {
+    "beat-036": "730c1872ceaee820",
+    "beat-053": "82e9b6d3f4d352d8",
+    "beat-059": "28a02e0176fef895",
+    "beat-063": "3ec0d329935519cc",
+    "beat-104": "653674a9d99e2fa0",
+    "beat-146": "327871dd21fba55d",
+    "beat-188": "61621ac24b7fd2f1"
+   },
+   "makeBookExit": 0
+  }
+ ]
+}

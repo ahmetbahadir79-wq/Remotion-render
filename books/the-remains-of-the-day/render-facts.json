@@ -1,0 +1,107 @@
+{
+  "note": "Three facts per run: technical (output file), quality (firewall PASS/FAIL), decision (operator). Append-only; FAIL records are never removed.",
+  "runs": [
+    {
+      "at": "2026-12-02T11:29:03.916Z",
+      "kind": "preflight",
+      "mode": "production",
+      "commit": "5db125ce",
+      "tools": "b0141171",
+      "pin": "5db125ce14a8",
+      "configHash": "4b1712255dadcce3",
+      "renderInputHash": "e73b3d655565bc45",
+      "quality": {
+        "status": "NOT_ASSESSED",
+        "blocks": null,
+        "reviews": null
+      },
+      "preview": {
+        "state": "READY",
+        "covered": false,
+        "mute": {
+          "label": "final",
+          "sample": "fresh",
+          "n": 30,
+          "wrong": 0,
+          "dead": 3,
+          "adds": 19,
+          "pass": true
+        }
+      },
+      "decision": {
+        "kind": "NOT_APPLICABLE",
+        "ok": true,
+        "accepted": false,
+        "reason": null,
+        "covered": 0,
+        "newFindings": 0,
+        "goneFindings": 0
+      },
+      "authorization": {
+        "at": "2026-12-02T11:28:39.124Z",
+        "recordedNow": true,
+        "kind": "render-authorization"
+      },
+      "technical": "NOT_RUN",
+      "credentials": {
+        "ok": true,
+        "source": "main checkout (read in place, not copied)",
+        "active": 10,
+        "usable": 10,
+        "verified": 10,
+        "refused": 0
+      }
+    },
+    {
+      "at": "2026-12-02T11:36:43.922Z",
+      "kind": "preflight",
+      "mode": "production",
+      "commit": "5db125ce",
+      "tools": "b0141171",
+      "pin": "5db125ce14a8",
+      "configHash": "4b1712255dadcce3",
+      "renderInputHash": "e73b3d655565bc45",
+      "quality": {
+        "status": "NOT_ASSESSED",
+        "blocks": null,
+        "reviews": null
+      },
+      "preview": {
+        "state": "READY",
+        "covered": false,
+        "mute": {
+          "label": "final",
+          "sample": "fresh",
+          "n": 30,
+          "wrong": 0,
+          "dead": 3,
+          "adds": 19,
+          "pass": true
+        }
+      },
+      "decision": {
+        "kind": "NOT_APPLICABLE",
+        "ok": true,
+        "accepted": false,
+        "reason": null,
+        "covered": 0,
+        "newFindings": 0,
+        "goneFindings": 0
+      },
+      "authorization": {
+        "at": "2026-12-02T11:28:39.124Z",
+        "recordedNow": false,
+        "kind": "render-authorization"
+      },
+      "technical": "NOT_RUN",
+      "credentials": {
+        "ok": true,
+        "source": "main checkout (read in place, not copied)",
+        "active": 10,
+        "usable": 10,
+        "verified": 10,
+        "refused": 0
+      }
+    }
+  ]
+}

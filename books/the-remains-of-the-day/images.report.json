@@ -1,0 +1,1700 @@
+{
+  "note": "gen-vox-images.py: one record per image (outcome ok|failed|skipped-existing|not-attempted-cap; promptSha = sha256 of the prompt, first 16 hex)",
+  "images": [
+    {
+      "path": "scenes/the-remains-of-the-day/beat-000.png",
+      "beat": "beat-000",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-001.png",
+      "beat": "beat-001",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ca2375fb9231108d",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-002.png",
+      "beat": "beat-002",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "527f320d9804f4f9",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-003.png",
+      "beat": "beat-003",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "6d92b49b1b595d60",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-005.png",
+      "beat": "beat-005",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "546dbf906134e17c",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-007.png",
+      "beat": "beat-007",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "48c2461824ffe37f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-008.png",
+      "beat": "beat-008",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b3a748aaa70fc874",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-009-a.png",
+      "beat": "beat-009",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "56cb500fbca486ea",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-009-b.png",
+      "beat": "beat-009",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d83572d38f467a6f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-010.png",
+      "beat": "beat-010",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b396d29a3cc5a9c4",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-011.png",
+      "beat": "beat-011",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "aafe51a32fecaacf",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-013.png",
+      "beat": "beat-013",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "20603087c4b4817d",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-014.png",
+      "beat": "beat-014",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "594a8ef3b673c90e",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-016.png",
+      "beat": "beat-016",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e79880486eeff514",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-017.png",
+      "beat": "beat-017",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b793528ed91220b3",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-018.png",
+      "beat": "beat-018",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d56ee104735967b4",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-020.png",
+      "beat": "beat-020",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d1837220a7f37336",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-021.png",
+      "beat": "beat-021",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "47b4e85803e348fc",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-022.png",
+      "beat": "beat-022",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "c62b3e375acde5d3",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-023.png",
+      "beat": "beat-023",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ee1f523e56a0fda2",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-026.png",
+      "beat": "beat-026",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "96798b8943c2990d",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-027.png",
+      "beat": "beat-027",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "135fa12644df1e72",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-028.png",
+      "beat": "beat-028",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "626f60dfac61fe32",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-029.png",
+      "beat": "beat-029",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "9fda88ea279aa604",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-030.png",
+      "beat": "beat-030",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "9648a6e8d57812d9",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-031.png",
+      "beat": "beat-031",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "023311db52ce4560",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-033.png",
+      "beat": "beat-033",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "a51482d3ba6a02a6",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-034.png",
+      "beat": "beat-034",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "758878b57e9b2533",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-035.png",
+      "beat": "beat-035",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "190e1eeff081c26b",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-036.png",
+      "beat": "beat-036",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "c738cb3552d1b639",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-037-a.png",
+      "beat": "beat-037",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4113a29a2fd944e3",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-037-b.png",
+      "beat": "beat-037",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f8be10e048b22081",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-038.png",
+      "beat": "beat-038",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d2f8f52558e95fe3",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-039.png",
+      "beat": "beat-039",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d787502ee5fe5603",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-040.png",
+      "beat": "beat-040",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "aaa62d81e4a805bb",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-041.png",
+      "beat": "beat-041",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "eed220db4c6cfb47",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-042.png",
+      "beat": "beat-042",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "7505bacbaceaff8f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-044-a.png",
+      "beat": "beat-044",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "a694ce65c3b3673f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-044-b.png",
+      "beat": "beat-044",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "9bc50b33c58e83ae",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-045.png",
+      "beat": "beat-045",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "7892147cfce26254",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-046-a.png",
+      "beat": "beat-046",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e9f5956f0710953b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-046-b.png",
+      "beat": "beat-046",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "89298e027312ce2d",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-047.png",
+      "beat": "beat-047",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d077bc578ba31d90",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-048.png",
+      "beat": "beat-048",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "9a076140cc10a84c",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-049.png",
+      "beat": "beat-049",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4c05cdee78fb1cfa",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-051.png",
+      "beat": "beat-051",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "030db890facdc5bd",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-052.png",
+      "beat": "beat-052",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "80711e0000517c65",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-053.png",
+      "beat": "beat-053",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "5fe56df7b7f2e331",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-054.png",
+      "beat": "beat-054",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "72dfb2bf988e555a",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-056.png",
+      "beat": "beat-056",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "cddf7fba85ec7788",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-057.png",
+      "beat": "beat-057",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "435bf66bb4694490",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-059.png",
+      "beat": "beat-059",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "7160df11fe81345d",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-060.png",
+      "beat": "beat-060",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "76cb8c925cddebcf",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-063.png",
+      "beat": "beat-063",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f0a6393ecbdbb4cf",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-064.png",
+      "beat": "beat-064",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "02e672cd11350b1b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-065.png",
+      "beat": "beat-065",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ecf9344b9c179ab7",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-066.png",
+      "beat": "beat-066",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "23f3d5a067ca9327",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-067.png",
+      "beat": "beat-067",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "1a886fbf6a0d75c3",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-068.png",
+      "beat": "beat-068",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "268d4dc343073287",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-069-a.png",
+      "beat": "beat-069",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2b5e815169436e12",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-069-b.png",
+      "beat": "beat-069",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "3fd6f88ccee28496",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-070.png",
+      "beat": "beat-070",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2260683ae8b4328e",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-072.png",
+      "beat": "beat-072",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "c3c66e0f0f2d048e",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-073.png",
+      "beat": "beat-073",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2a3f7096099436da",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-074.png",
+      "beat": "beat-074",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d366a4d2d5fde89b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-076.png",
+      "beat": "beat-076",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4cec86fb429be463",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-077.png",
+      "beat": "beat-077",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "c6104e4840e7be1b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-078.png",
+      "beat": "beat-078",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b6fe039d0bc000bd",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-081.png",
+      "beat": "beat-081",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f82118c96b24e3aa",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-082.png",
+      "beat": "beat-082",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0474bb6033ab228f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-083.png",
+      "beat": "beat-083",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "56b4b63e632a13b0",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-084.png",
+      "beat": "beat-084",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4dfa998c6ca351fd",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-085.png",
+      "beat": "beat-085",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "5dad4bcaf0593576",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-086.png",
+      "beat": "beat-086",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "176e65a81681b6d5",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-088.png",
+      "beat": "beat-088",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "807f82af8fa3caa0",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-090.png",
+      "beat": "beat-090",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "8ea6916f43497cf1",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-091.png",
+      "beat": "beat-091",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "3839c89c1971a6e4",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-092.png",
+      "beat": "beat-092",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "45896019b4263789",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-093.png",
+      "beat": "beat-093",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "54f5a28598bd36ea",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-094.png",
+      "beat": "beat-094",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "689c5a250997689b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-095.png",
+      "beat": "beat-095",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e67acebecee6cb02",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-096.png",
+      "beat": "beat-096",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "989e4156078bd570",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-097.png",
+      "beat": "beat-097",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2db2bce227d9b6c1",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-099.png",
+      "beat": "beat-099",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0fe2cc5497b17193",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-100-a.png",
+      "beat": "beat-100",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "84301172bf05f43a",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-100-b.png",
+      "beat": "beat-100",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4e917080c091bc35",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-101.png",
+      "beat": "beat-101",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f77f774c7fb22c74",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-102.png",
+      "beat": "beat-102",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "7af8fb5309610604",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-103-a.png",
+      "beat": "beat-103",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0a4ec19fa426af95",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-103-b.png",
+      "beat": "beat-103",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "6b88704463d669d1",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-104.png",
+      "beat": "beat-104",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "66aae472e33937d3",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-106.png",
+      "beat": "beat-106",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "285242218828214f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-107.png",
+      "beat": "beat-107",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "a938c60fcda880c6",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-108.png",
+      "beat": "beat-108",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "9d16a1ed33fc8047",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-109.png",
+      "beat": "beat-109",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "726cd8fc447c21a6",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-110.png",
+      "beat": "beat-110",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "6392654690c2759d",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-111.png",
+      "beat": "beat-111",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "8e47b8cb8c7cea6d",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-112.png",
+      "beat": "beat-112",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "eb4133f5108152c4",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-114.png",
+      "beat": "beat-114",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "4e81e8409271e613",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-115.png",
+      "beat": "beat-115",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e235bbf38d86c5fc",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-117.png",
+      "beat": "beat-117",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "15be6f9b31760343",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-119.png",
+      "beat": "beat-119",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "d35c4b624ac123c5",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-120.png",
+      "beat": "beat-120",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "156f28913ba50293",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-121.png",
+      "beat": "beat-121",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "baca24ec9045a665",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-122.png",
+      "beat": "beat-122",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "3c0213cbf10bc957",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-123-a.png",
+      "beat": "beat-123",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "7aed854781bcbd27",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-123-b.png",
+      "beat": "beat-123",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "05f9c0822683cd5d",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-124.png",
+      "beat": "beat-124",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "6a4229415bbd11eb",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-125.png",
+      "beat": "beat-125",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "3cbfad19ba6fdcef",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-126.png",
+      "beat": "beat-126",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "26d51a3d2bb5333b",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-127.png",
+      "beat": "beat-127",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "c8e66a0bd8a425ad",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-128.png",
+      "beat": "beat-128",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "975b2991479f1e52",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-129.png",
+      "beat": "beat-129",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ab023ab3fe04cc83",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-131-a.png",
+      "beat": "beat-131",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "42d037b60ed599a7",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-131-b.png",
+      "beat": "beat-131",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "021a28e536716537",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-132.png",
+      "beat": "beat-132",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e6170065d36ebef2",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-133-a.png",
+      "beat": "beat-133",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "5a98d5091be43f3f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-133-b.png",
+      "beat": "beat-133",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b5786ae0a37bd178",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-135.png",
+      "beat": "beat-135",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "42f5c708d8c1d4a9",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-136.png",
+      "beat": "beat-136",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "891f31088376dc40",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-138.png",
+      "beat": "beat-138",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "1946bba6fb7d089f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-140.png",
+      "beat": "beat-140",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ed9be935e7178426",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-141.png",
+      "beat": "beat-141",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "ba5b55bc3e329600",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-142-a.png",
+      "beat": "beat-142",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "06ffab2bcc15c5d2",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-142-b.png",
+      "beat": "beat-142",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "770ed8d62ecab181",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-144.png",
+      "beat": "beat-144",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e57f0be21ce4c83c",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-145.png",
+      "beat": "beat-145",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0fe105abac2b9781",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-146.png",
+      "beat": "beat-146",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "8d69ba06dbbcdd5f",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-147.png",
+      "beat": "beat-147",
+      "attempts": 3,
+      "filtered": 0,
+      "promptSha": "a7bf66bfbd20eed9",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-148-a.png",
+      "beat": "beat-148",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0e5b1038deb066e5",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-148-b.png",
+      "beat": "beat-148",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "95ff8c19f6cbdaab",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-149.png",
+      "beat": "beat-149",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "89959052e7ef8c8c",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-151.png",
+      "beat": "beat-151",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "daa8d9d23ffcc63d",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-152.png",
+      "beat": "beat-152",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "503310ed6b43dc63",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-153.png",
+      "beat": "beat-153",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "34ad61831fae8754",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-155.png",
+      "beat": "beat-155",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "81e622d7f1c2d116",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-156-a.png",
+      "beat": "beat-156",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "888af1583e89b6bd",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-156-b.png",
+      "beat": "beat-156",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "16aa3cd11ca0ba5c",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-158.png",
+      "beat": "beat-158",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0bd6583595199459",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-159.png",
+      "beat": "beat-159",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "a81beae8bffa98f1",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-162.png",
+      "beat": "beat-162",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "bc831e03b2ac6e2c",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-163.png",
+      "beat": "beat-163",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "d4bf3de897d08877",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-164.png",
+      "beat": "beat-164",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0cf397347067cbe6",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-165.png",
+      "beat": "beat-165",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "034fa98fee5abb52",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-166.png",
+      "beat": "beat-166",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b6c2bc42a03ae027",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-168.png",
+      "beat": "beat-168",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "df83d66cd9d737ee",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-169.png",
+      "beat": "beat-169",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "05c6bea01caf8b4b",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-171.png",
+      "beat": "beat-171",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f4c4ce207b186687",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-173.png",
+      "beat": "beat-173",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "e734d8cf5f043051",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-174.png",
+      "beat": "beat-174",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "055c01afdf4f8a35",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-175.png",
+      "beat": "beat-175",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "6b9195289573987f",
+      "outcome": "ok",
+      "at": "2026-12-01T15:23:26.152954+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-176.png",
+      "beat": "beat-176",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "5a917d550a460048",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-179.png",
+      "beat": "beat-179",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "eb9a951b784fc5c8",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-180.png",
+      "beat": "beat-180",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b72923b5e9866ba6",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-181.png",
+      "beat": "beat-181",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "3af036a06f83bedb",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-182.png",
+      "beat": "beat-182",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2ee7021c2904aa02",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-183-a.png",
+      "beat": "beat-183",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "3521b32812c9a95e",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-183-b.png",
+      "beat": "beat-183",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "0ffe79ce25c05edf",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-185.png",
+      "beat": "beat-185",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "c1175229806031d5",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-186.png",
+      "beat": "beat-186",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "cf61ece90adf2fb1",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-187.png",
+      "beat": "beat-187",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "50738e0dc1e69639",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-188.png",
+      "beat": "beat-188",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "108c1581754a4ffc",
+      "outcome": "ok",
+      "at": "2026-12-01T15:36:31.070823+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-189.png",
+      "beat": "beat-189",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "a212a0237cb1c654",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-190.png",
+      "beat": "beat-190",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e3efbeb0580903b2",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-191.png",
+      "beat": "beat-191",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "679b8c00e6ee36c7",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-192.png",
+      "beat": "beat-192",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "2c51f7d76aee246f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-193-a.png",
+      "beat": "beat-193",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "e98445bf0a63d1b3",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-193-b.png",
+      "beat": "beat-193",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "cfaa378ba364de5f",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-194.png",
+      "beat": "beat-194",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b93a515ad2f69585",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-195.png",
+      "beat": "beat-195",
+      "attempts": 2,
+      "filtered": 0,
+      "promptSha": "f00f005fb7e9f7f5",
+      "outcome": "ok",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-196.png",
+      "beat": "beat-196",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "da66ffe482807198",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-198.png",
+      "beat": "beat-198",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "b80a40a6bab05c56",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-200.png",
+      "beat": "beat-200",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "f75752faeb8fc8c4",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-201.png",
+      "beat": "beat-201",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "05a564a47db3ef37",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/beat-202.png",
+      "beat": "beat-202",
+      "attempts": 1,
+      "filtered": 0,
+      "promptSha": "aa7e5faa70b87b43",
+      "outcome": "ok",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-bus-stop.png",
+      "beat": "place:bus-stop",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-country-road.png",
+      "beat": "place:country-road",
+      "attempts": 3,
+      "filtered": 2,
+      "promptSha": "917b6b8c1b73ee5a",
+      "outcome": "failed",
+      "softenedPrompt": "cinematic wide establishing shot of an empty place: a narrow English West Country lane in July 1956, hedgerows and green rolling hills, a black 1950s Ford saloon. No people, no figures, nobody. Wide composition, calm open middle third, details at the edges, soft natural light, muted palette, painterly matte, no text, no words, no letters, no signs with writing, no watermark",
+      "lastError": "EXC: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=120)",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-dining-room.png",
+      "beat": "place:dining-room",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-father-attic.png",
+      "beat": "place:father-attic",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-great-hall.png",
+      "beat": "place:great-hall",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-kenton-parlour.png",
+      "beat": "place:kenton-parlour",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-lawn-summerhouse.png",
+      "beat": "place:lawn-summerhouse",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-library.png",
+      "beat": "place:library",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-mortimers-pond.png",
+      "beat": "place:mortimers-pond",
+      "attempts": 3,
+      "filtered": 3,
+      "promptSha": "cf5ad0ff8c28b20d",
+      "outcome": "failed",
+      "softenedPrompt": "cinematic wide establishing shot of an empty place: a quiet rural pond in Dorset with reeds and trees, a 1950s Ford parked at the edge. No people, no figures, nobody. Wide composition, calm open middle third, details at the edges, soft natural light, muted palette, painterly matte, no text, no words, no letters, no signs with writing, no watermark",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-moscombe-cottage.png",
+      "beat": "place:moscombe-cottage",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-pantry.png",
+      "beat": "place:pantry",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-salisbury-guesthouse.png",
+      "beat": "place:salisbury-guesthouse",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-smoking-room.png",
+      "beat": "place:smoking-room",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-staircase.png",
+      "beat": "place:staircase",
+      "attempts": 3,
+      "filtered": 3,
+      "promptSha": "3330e7ffcb23a970",
+      "outcome": "failed",
+      "softenedPrompt": "cinematic wide establishing shot of an empty place: the grand oak staircase of Darlington Hall at night, lamplight on the banister. No people, no figures, nobody. Wide composition, calm open middle third, details at the edges, soft natural light, muted palette, painterly matte, no text, no words, no letters, no signs with writing, no watermark",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-taunton-tearoom.png",
+      "beat": "place:taunton-tearoom",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    },
+    {
+      "path": "scenes/the-remains-of-the-day/place-weymouth-pier.png",
+      "beat": "place:weymouth-pier",
+      "outcome": "skipped-existing",
+      "at": "2026-12-01T14:37:58.986985+00:00"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "the-remains-of-the-day",
+  "status": "NOT_READY",
+  "at": "2026-12-02T06:53:49.515Z",
+  "metaSha256": "66ea084db2baf060aa35daf4641df7f22fbc82b73c4277922d88b974894ac1f5",
+  "mdSha256": "ac72a1ffa16b1faa8b37c294460085637cb0f9af8407e45899b0a8babe930cd6",
+  "cleanVttSha256": "42d06c7e50fc40e908fff9e745a30cf9f7ee6b511c0ea1ff6de69aef9f030a33",
+  "errors": [
+    "NO_PRODUCER_NOTE: book.json has no operator take (node scripts/producer-note.js --slug=the-remains-of-the-day --question=… then --tr=… --note=…) — the producer's note is the human element of every upload"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,3474 @@
+{
+  "slug": "the-remains-of-the-day",
+  "title": "The Remains of the Day",
+  "author": "Kazuo Ishiguro",
+  "genre": "fiction",
+  "count": 203,
+  "instructions": "Author one design per beat, SAME order & length. Then: node scripts/plan-vox.js --designs=<thisFileEdited> (same other args).",
+  "designSchema": {
+    "type": "title|statement|list|quote|stat|imagefocus|compare|punchline|checklist|polaroid|chart",
+    "kicker": "2-4 word ALL-CAPS section tag or ''",
+    "emphasis": "1-3 SHORT ALL-CAPS words: pick the most SPECIFIC nouns — names, places, key terms, numbers (never generic verbs/adjectives, never a full sentence)",
+    "items": "list-only: 2-4 SHORT ALL-CAPS items, else []",
+    "image": "null OR {subject:'concrete cinematic visual, no text', style:'cutout'|'card'}",
+    "compare": "compare-only: {left:{label,subject},right:{label,subject}}, else null"
+  },
+  "beats": [
+    {
+      "i": 0,
+      "text": "Imagine dedicating your entire life to perfecting a single craft. Picture",
+      "design": {
+        "type": "title",
+        "kicker": "BOOK BREAKDOWN",
+        "emphasis": [
+          "IMAGINE",
+          "DEDICATING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "dedicating, perfecting, imagine",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 1,
+      "text": "yourself polishing silver until it gleams like a flawless mirror,",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "YOURSELF",
+          "POLISHING",
+          "SILVER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 2,
+      "text": "pouring every ounce of your energy, your youth, and your identity into making sure that silver is entirely without blemish.",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "POURING",
+          "EVERY"
+        ],
+        "items": [
+          "YOUR ENERGY",
+          "YOUR YOUTH",
+          "YOUR IDENTITY"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 3,
+      "text": "And then imagine looking into that mirror decades later, the silver shining perfectly, only to realize that the men you served with it were monsters.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MIRROR",
+          "DECADES",
+          "LATER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 4,
+      "text": "Today we're opening a case file on a man named Stevens. The evidence before us spans three decades of a life lived entirely within the walls",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "NAMED",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "stevens., evidence, entirely",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 5,
+      "text": "of a grand English estate called Darlington Hall. You, the listener, are invited to examine this evidence alongside us because what",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "CALLED",
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, alongside, listener",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 6,
+      "text": "we are dealing with here is the psychology of complicity. The case we are presenting concerns a specific document.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PRESENTING",
+          "CONCERNS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 7,
+      "text": "It is a personal account, a diary of sorts written by Stevens during a six-day motoring trip across the English countryside in the summer of 1956.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "ENGLISH",
+          "COUNTRYSIDE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "countryside, personal, motoring",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 8,
+      "text": "Our mission is to test the validity of this account. I intend to prove that Stevens saw everything. His account is a carefully constructed alibi",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "SAW",
+          "EVERYTHING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "everything., constructed, carefully",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 9,
+      "text": "and the very dignity that cost him his chance at love with a woman named Miss Kenton was the exact tool that served his employer, Lord Darlington, in his",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "NAMED",
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, employer, dignity",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 10,
+      "text": "dealings with the Nazis. I approach this exact same document with a completely different lens, and I accept no conclusion until the evidence",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "EXACT",
+          "SAME",
+          "DOCUMENT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "completely, conclusion, different",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 11,
+      "text": "is laid bare on the table. My stance is that Stevens's actions, however tragic they appear in retrospect, were the necessary preservation of the",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "ACTIONS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "preservation, retrospect, necessary",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 12,
+      "text": "only reality and the only life he possessed. Exhibit one, the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ONLY",
+          "REALITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 13,
+      "text": "portrait. Picture a man balancing precariously on a library stepladder.",
+      "design": {
+        "type": "polaroid",
+        "kicker": "",
+        "emphasis": [
+          "LIBRARY",
+          "STEPLADDER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "precariously, stepladder., portrait.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 14,
+      "text": "It is July 1956. Dust motes are floating in the shafts of and Stevens is up there carefully dusting the",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "JULY",
+          "1956"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "carefully, floating, stevens",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 15,
+      "text": "portrait of Viscount Wetherby. He's performing the meticulous maintenance of a world that no longer truly exists.",
+      "design": {
+        "type": "polaroid",
+        "kicker": "",
+        "emphasis": [
+          "VISCOUNT",
+          "WETHERBY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "maintenance, performing, meticulous",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 16,
+      "text": "His current employer, an American gentleman named Mr. Farraday, enters the room carrying a few volumes to return to the shelves. The cultural clash is Mr.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AMERICAN",
+          "GENTLEMAN",
+          "NAMED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "gentleman, employer, american",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 17,
+      "text": "Farraday sets his books down on a table, seats himself on a chaise longue, and stretches out his legs. It is a physical informality that Stevens's previous",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "PREVIOUS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "informality, stretches, farraday",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 18,
+      "text": "master would never ever have permitted. Looking up at the butler perched on the ladder, the wealthy American offers him the use of his Ford motor car for a",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "WEALTHY",
+          "AMERICAN",
+          "OFFERS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "permitted., american, looking",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 19,
+      "text": "trip to the West Country while he himself returns to the United States for 5 This unprecedented shocking offer of leisure coincides",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "UNITED",
+          "STATES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "unprecedented, coincides, shocking",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 20,
+      "text": "perfectly with the arrival of a letter. Miss Kenton, the former housekeeper who left Darlington Hall 20 years prior to marry, writes to Stevens after",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "HALL",
+          "20"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "housekeeper, darlington, perfectly",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 21,
+      "text": "seven years of absolute Her letter is heavy with the exhaustion of a failing marriage. She uses phrases that speak of a desolate life",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FAILING",
+          "MARRIAGE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 22,
+      "text": "imbued with a deep nostalgic longing for her days working alongside him at Darlington Hall. Stevens reads this painful correspondence and",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "correspondence, darlington, nostalgic",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 23,
+      "text": "immediately decides to take the American's car on a motoring trip to the West Country, which is exactly where Miss Kenton now lives.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "WEST",
+          "COUNTRY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "immediately, americans, motoring",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 24,
+      "text": "This opening scene proves Stevens is seizing a sanctioned professional excuse to pursue a deeply personal lost love.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "PROVES",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "professional, sanctioned, personal",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 25,
+      "text": "A completely different way to read this exact same sequence of events is that",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EXACT",
+          "SAME"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 26,
+      "text": "Stevens is simply a dedicated aging professional trying to manage a failing estate.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "DEDICATED",
+          "AGING",
+          "PROFESSIONAL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 27,
+      "text": "He is executing an employer's suggestion to improve his knowledge of the English countryside. He desperately wants to see the woman he let slip away decades ago.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "ENGLISH",
+          "COUNTRYSIDE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "countryside., desperately, suggestion",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 28,
+      "text": "But his internal repression is so severe that he refuses to admit it, even to the pages of his own private diary.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "INTERNAL",
+          "REPRESSION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 29,
+      "text": "Mr. Farraday playfully banters with him, suggesting a trip would do him good. And Stevens, recognizing that his modern employer views this as a friendly",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MODERN",
+          "EMPLOYER",
+          "VIEWS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "recognizing, suggesting, playfully",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 30,
+      "text": "sporting exchange, complies to keep the peace. The arrival of the letter",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SPORTING",
+          "EXCHANGE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 31,
+      "text": "from Miss Kenton merely alerts him to a highly practical staffing solution.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "practical, solution., staffing",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 32,
+      "text": "A second piece of evidence from the very early pages of his account",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SECOND",
+          "PIECE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 33,
+      "text": "settles this record of his true motivations. Stevens spends an inordinate, almost absurd",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "SPENDS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 34,
+      "text": "amount of time focusing obsessively on small errors he has been making at work He specifically cites an incident in April relating to a smudge",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "APRIL",
+          "RELATING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "specifically, obsessively, focusing",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 35,
+      "text": "on the silver. He uses these minor, largely invisible faults as a grand towering administrative rationalization for why he urgently needs",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "TOWERING",
+          "ADMINISTRATIVE",
+          "RATIONALIZATION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 36,
+      "text": "to rest, take the Ford, and retrieve Miss Kenton to restore the staff to its former glory. He builds a massive bureaucratic justification",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "RETRIEVE",
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "justification, bureaucratic, retrieve",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 37,
+      "text": "for what is fundamentally a romantic pilgrimage. We can agree that Stevens is entirely masking his personal desires behind the impenetrable shield",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "PERSONAL",
+          "DESIRES",
+          "BEHIND"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "fundamentally, impenetrable, pilgrimage.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 38,
+      "text": "of professional duties. What remains unexplained is why he is so psychologically fractured, that he's entirely incapable of admitting this basic",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "REMAINS",
+          "UNEXPLAINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 39,
+      "text": "human longing to himself. Stevens departs Darlington Hall and journeys toward the West Country, stopping first in a city known for its cathedral.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DEPARTS",
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, cathedral., himself.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 40,
+      "text": "Exhibit two, dignity. Morning sunlight hits the glass of a guest house window in Salisbury. Stevens stands alone, looking",
+      "design": {
+        "type": "place",
+        "kicker": "",
+        "emphasis": [
+          "WINDOW",
+          "IN",
+          "SALISBURY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 41,
+      "text": "out. It is the morning of his second day on the road, and the vast rolling English countryside spreads out before him.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "ROLLING",
+          "ENGLISH",
+          "COUNTRYSIDE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "countryside, morning, rolling",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 42,
+      "text": "He finds the landscape deeply satisfying, noting its calm restraint, and this specific visual prompts him to muse extensively on the abstract",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SPECIFIC",
+          "VISUAL",
+          "PROMPTS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 43,
+      "text": "concept of greatness. He concludes that the English landscape is",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "ENGLISH",
+          "LANDSCAPE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "greatness., concludes, landscape",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 44,
+      "text": "great precisely because it lacks superficial drama or jagged mountains.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "LACKS",
+          "SUPERFICIAL",
+          "DRAMA"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 45,
+      "text": "And he immediately applies this geographical theory to his own profession. Greatness, he defines for you with absolute certainty, is a quality",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ABSOLUTE",
+          "CERTAINTY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 46,
+      "text": "of dignity where a great butler never under any circumstances sheds his professional role in public. He compares lesser butlers to men who",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "COMPARES",
+          "LESSER",
+          "BUTLERS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 47,
+      "text": "tear off their suits at the first provocation. A great butler wears his",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "GREAT",
+          "BUTLER",
+          "WEARS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 48,
+      "text": "professionalism like a second skin, never allowing the external world to pierce it.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EXTERNAL",
+          "WORLD"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 49,
+      "text": "This extended musing proves his concept of dignity is actually a rigid psychological armor. It is a defense mechanism meant to completely block out",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EXTENDED",
+          "MUSING",
+          "PROVES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 50,
+      "text": "genuine human connection, spontaneous emotion or dangerous internal reflection. Dignity in this context is his ultimate",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "DANGEROUS",
+          "INTERNAL",
+          "REFLECTION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 51,
+      "text": "art form. It is the only method he possesses to maintain order in an inherently chaotic and violent world. We can test the extremes of this stoic",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MAINTAIN",
+          "ORDER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 52,
+      "text": "ideal by looking at the specific historical example he uses to justify it. He recalls his father's absolute favorite story about a",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FATHER",
+          "ABSOLUTE",
+          "FAVORITE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 53,
+      "text": "legendary British butler working in colonial India. According to the legend, this butler walked into the dining room before a party, noticed a wild",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LEGENDARY",
+          "BRITISH",
+          "BUTLER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "butler, legendary, according",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 54,
+      "text": "tiger resting under the dining table, quietly retrieved a firearm, shot the animal dead, and returned to the drawing room to serve tea.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "TIGER",
+          "RESTING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 55,
+      "text": "When the employer asked if all was well, the butler replied perfectly fine, and that there would be no discernable traces left of the recent occurrence by the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "DISCERNABLE",
+          "TRACES",
+          "LEFT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 56,
+      "text": "time dinner was served. Stevens holds this colonial fable up as the absolute pinnacle of human achievement.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ABSOLUTE",
+          "PINNACLE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 57,
+      "text": "The standard is set perfectly clear by that violent, suppressed anecdote. Dignity requires the total erasure of visible personal struggle, even",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "VISIBLE",
+          "PERSONAL",
+          "STRUGGLE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 58,
+      "text": "in the face of literal life or death chaos. What remains unexplained is whether this relentless daily erasure destroys the human being inside the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "RELENTLESS",
+          "DAILY",
+          "ERASURE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 59,
+      "text": "suit. This obsession with flawless execution brings his mind directly to the man who taught it to him, his father, whose own flawless facade was",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FLAWLESS",
+          "EXECUTION",
+          "BRINGS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 60,
+      "text": "beginning to violently crumble. Exhibit three, the porcelain figure. An old man lies fallen on four stone flagstones embedded",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "STONE",
+          "FLAGSTONES",
+          "EMBEDDED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 61,
+      "text": "in the It is the early 1930s. Stevens's father is",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EARLY",
+          "1930S"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 62,
+      "text": "72 years old. His body heavily ravaged by arthritis,",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "72",
+          "YEARS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 63,
+      "text": "but he has been brought onto the staff by his son to serve as underbutler. The physical decline is becoming impossible to hide.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "BECOMING",
+          "IMPOSSIBLE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 64,
+      "text": "First, the old man misplaces a decorative china on the upstairs landing, putting it outside the wrong door, a geographic error that deeply unsettles the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "UPSTAIRS",
+          "LANDING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 65,
+      "text": "house. Then comes the critical public failure. The father is tasked with carrying a heavily loaded tea tray across the vast lawn toward",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "CRITICAL",
+          "PUBLIC",
+          "FAILURE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 66,
+      "text": "the summer house where Lord Darlington and two guests are waiting in the afternoon sun. There are four flagstones embedded in the grass, serving his shallow",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, flagstones, afternoon",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 67,
+      "text": "steps. The old man's legs give out. He stumbles on these steps and collapses, scattering the silver teapot, the fine china cups, and the sandwiches",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SILVER",
+          "TEAPOT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 68,
+      "text": "across the grass while his aristocratic employer watches the entire humiliating spectacle. This sequence proves Stevens prioritizes the mechanical",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "PROVES",
+          "STEVENS",
+          "PRIORITIZES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "aristocratic, humiliating, prioritizes",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 69,
+      "text": "perfection of the estate over his own father's physical mortality. He watches his father's body break down, but views it primarily as a logistical",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FATHER",
+          "PHYSICAL",
+          "MORTALITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 70,
+      "text": "staffing crisis and an unbearable embarrassment to the smooth operation of Darlington Hall. The deep emotional undercurrent of this arrangement tells a far more complicated",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "embarrassment, undercurrent, arrangement",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 71,
+      "text": "story. Stevens is actively protecting his father's immense pride. He knows this fiercely independent old man, a titan of their domestic",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FATHER",
+          "IMMENSE",
+          "PRIDE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 72,
+      "text": "profession who spent his life commanding vast estates, would absolutely despise being pitied or treated as an invalid.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "COMMANDING",
+          "VAST",
+          "ESTATES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 73,
+      "text": "The physician, who arrives to assess the aftermath, settles the reality of the situation.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ASSESS",
+          "THE",
+          "AFTERMATH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 74,
+      "text": "Dr. Meredith examines the unconscious old man, noting that his face has gone",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MEREDITH",
+          "EXAMINES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 75,
+      "text": "an oddly terrifying gray color, and politely tells Lord Darlington that the father's just overwork.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "terrifying, darlington, overwork.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 76,
+      "text": "It is a polite aristocratic fiction to mask physical ruin. Furthermore, Miss Kenton writes in her letter about a haunting memory from this exact period.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON",
+          "WRITES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "aristocratic, furthermore, physical",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 77,
+      "text": "She recalls looking out of an upper window and seeing the father pacing the lawn near the summer house, looking down at the grass where he fell, scanning the ground as though searching for",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "FATHER",
+          "PACING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 78,
+      "text": "an imaginary precious jewel. The physical decline of the father is a tragic inevitable mirror that Stevens simply refuses to look into.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "SIMPLY",
+          "REFUSES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "inevitable, imaginary, precious",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 79,
+      "text": "What remains unexplained is why the aristocratic system they inhabit demands such a brutal, silent sacrifice of its The father's final",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "REMAINS",
+          "UNEXPLAINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 80,
+      "text": "physical collapse coincides directly with the most momentous political event in the house's history. Exhibit four, the 1923 conference.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "1923",
+          "CONFERENCE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 81,
+      "text": "A man stands completely still on a grand staircase holding a heavy silver tray of port. It is the final tense evening of an international conference Lord",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "INTERNATIONAL",
+          "CONFERENCE",
+          "LORD"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "international, completely, conference",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 82,
+      "text": "Darlington is hosting to renegotiate the Versailles treaty. The geopolitical stakes are massive. The economic survival of Europe is being debated in",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "VERSAILLES",
+          "TREATY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "geopolitical, renegotiate, darlington",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 83,
+      "text": "the rooms above. Miss Kenton finds Stevens on the stairs, stops him, and quietly tells him his father passed away four minutes ago.",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "FINDS",
+          "STEVENS"
+        ],
+        "items": [
+          "STAIRS",
+          "STOPS HIM",
+          "QUIETLY TELLS"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 84,
+      "text": "Stevens processes this monumental information, his face betraying nothing, and then states he must return to his duties because his father would have wished",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MONUMENTAL",
+          "INFORMATION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 85,
+      "text": "him to do so. He walks back upstairs into the smoking room, flawlessly",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "WALKS",
+          "BACK",
+          "UPSTAIRS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 86,
+      "text": "pours the port for the global delegates, and decades later calls the evening",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "DECADES",
+          "LATER",
+          "CALLS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 87,
+      "text": "a supreme professional triumph. This piece of evidence points the exact other way from the prosecution's central thesis.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SUPREME",
+          "PROFESSIONAL",
+          "TRIUMPH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 88,
+      "text": "It seems to prove an astonishing triumph of duty where Stevens achieves",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "ACHIEVES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "astonishing, achieves, triumph",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 89,
+      "text": "his ultimate professional ideal. The alternative reading is far more harrowing.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ULTIMATE",
+          "PROFESSIONAL",
+          "IDEAL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 90,
+      "text": "This is a devastating moment of emotional mutilation. Stevens gives the old man the only tribute he knows how to give, which is flawless, unbroken",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EMOTIONAL",
+          "MUTILATION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 91,
+      "text": "When Stevens finally does carve out a few minutes to visit his father's room, Dr. Meredith stops him and says there was nothing in the world you could have done to save him.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "FINALLY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "meredith, stevens, finally",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 92,
+      "text": "But the room is entirely devoid of proper mourning or quiet dignity. It smells inappropriately of roasting meat because the cook, Mrs.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "PROPER",
+          "MOURNING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "inappropriately, entirely, mourning",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 93,
+      "text": "Mortimer, is weeping hysterically over the body while still wearing her grease-covered kitchen apron. Now, the second scene of this crucial exhibit unfolds in full.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "CRUCIAL",
+          "EXHIBIT",
+          "UNFOLDS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 94,
+      "text": "Picture the grand banquet table littered with the remnants of the evening meal. The international delegates have consumed liberal amounts of wine and the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "CONSUMED",
+          "LIBERAL",
+          "AMOUNTS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 95,
+      "text": "diplomatic polite fictions are dissolving. The American delegate, Mr. Lewis, stands up abruptly, his knuckles wrapping loudly on the polished wood.",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "AMERICAN",
+          "DELEGATE"
+        ],
+        "items": [
+          "LEWIS",
+          "ST",
+          "S UP"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 96,
+      "text": "He points directly at the French delegate, Mr. Dupont, and then exposes Lord Darlington in front of the entire stunned room.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "EXPOSES",
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, directly, delegate",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 97,
+      "text": "He calls Darlington a naive, manipulative amateur. He states flatly that the days of honorable gentlemen settling global affairs and private",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "CALLS",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "manipulative, darlington, honorable",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 98,
+      "text": "drawing rooms are over, and that Darlington is dangerously out of his depth. Stevens overhears this entire damning truth while standing entirely",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "dangerously, darlington, overhears",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 99,
+      "text": "still just outside the thick oak door waiting to serve the next course. I argue this second scene proves Stevens heard the absolute unvarnished",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "PROVES",
+          "STEVENS",
+          "HEARD"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "unvarnished, absolute, outside",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 100,
+      "text": "truth about his master's dangerous I counter that Stevens deliberately, methodically narrowed his",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "DELIBERATELY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "deliberately, methodically, dangerous",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 101,
+      "text": "focus to the immediate task of service. Lord Darlington immediately dismisses the Americans tension, standing up to deliver a grand toast to",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "AMERICANS",
+          "TENSION"
+        ],
+        "items": [
+          "AMERICANS TENSION",
+          "ST",
+          "ING UP"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 102,
+      "text": "peace and justice in Europe. Stevens takes this aristocratic toast at face value, choosing to deeply trust the moral authority of his employer",
+      "design": {
+        "type": "place",
+        "kicker": "",
+        "emphasis": [
+          "JUSTICE",
+          "IN",
+          "EUROPE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 103,
+      "text": "rather than the rude, drunken disruption of a foreign guest. We agree Stevens",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AGREE",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "disruption, drunken, foreign",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 104,
+      "text": "achieved his peak professional success on the exact night he lost his father",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PEAK",
+          "PROFESSIONAL",
+          "SUCCESS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 105,
+      "text": "and his master lost his political moral compass. What remains unexplained is how a human mind survives that level of cognitive dissonance,",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "POLITICAL",
+          "MORAL",
+          "COMPASS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 106,
+      "text": "holding the heavy silver tray perfectly steady while his entire world collapses on both sides of the Decades later, steering the Ford",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DECADES",
+          "LATER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "perfectly, collapses, steering",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 107,
+      "text": "far from those grand geopolitical events, Stevens encounters a stranger who forces him to confront his former master's name.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "GRAND",
+          "GEOPOLITICAL",
+          "EVENTS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "geopolitical, encounters, stranger",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 108,
+      "text": "Exhibit 5, the denial. Stevens stands with a tin water can by the hood of the car. He is cooling the Ford's overheating radiator at a rural spot",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "FORD",
+          "OVERHEATING",
+          "RADIATOR"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "overheating, radiator, exhibit",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 109,
+      "text": "called Mortimer's Pond. A local working-class man approaches admiring the expensive vehicle and strikes up a casual conversation.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "CALLED",
+          "MORTIMER",
+          "POND"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "working-class, conversation., approaches",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 110,
+      "text": "When the man asks where Stevens works and hears the grand name of Darlington Hall,",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, stevens, where",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 111,
+      "text": "his eyes widen and he asks if Stevens worked for the late Lord Darlington",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LATE",
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, stevens, worked",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 112,
+      "text": "himself. Stevens looks directly at the man and flatly denies ever serving Lord Darlington. He claims without hesitation that his employment at the house began",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "SERVING",
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington., hesitation, employment",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 113,
+      "text": "after the Lord's passing. This proves Stevens knows Darlington's historical legacy is utterly toxic.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "KNOWS",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlingtons, historical, passing.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 114,
+      "text": "He is actively hiding his long association out of deep self-preservation and profound lingering shame. He denies it, yes, but he carefully",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PROFOUND",
+          "LINGERING",
+          "SHAME"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 115,
+      "text": "justifies this denial in his diary as a noble way to protect",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "JUSTIFIES",
+          "THIS",
+          "DENIAL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 116,
+      "text": "his master's memory from the uncomprehending simplified judgment of common strangers.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "UNCOMPREHENDING",
+          "SIMPLIFIED",
+          "JUDGMENT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 117,
+      "text": "The local man to the pond is a working-class fellow who likely only knows the scandalous, sensationalized newspaper headlines about Darlington's fascist sympathies.",
+      "design": {
+        "type": "document",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "FASCIST",
+          "SYMPATHIES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 118,
+      "text": "A second piece of evidence shows him making this exact same denial to an entirely different class of person. Months earlier, an American guest of Mr.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AMERICAN",
+          "GUEST"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "different, evidence, entirely",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 119,
+      "text": "Farraday's, a wealthy woman named Mrs. Wakefield, explicitly asks Stevens if he was the butler during Lord Darlington's infamous time.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "DARLINGTON",
+          "INFAMOUS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlingtons, explicitly, farradays",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 120,
+      "text": "Stevens lies and denies it to her face as well. He later rationalizes this second lie to himself as a mere desire to avoid the unpleasantness",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "LATER",
+          "RATIONALIZES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 121,
+      "text": "of explaining the complex past to someone who might hold preconceived notions.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "HOLD",
+          "PRECONCEIVED",
+          "NOTIONS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 122,
+      "text": "We agree Stevens is actively haunted by the public disgrace of Darlington",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AGREE",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, actively, disgrace",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 123,
+      "text": "Hall. What remains unexplained is whether his shame is truly for Lord Darlington's ruined historical reputation or if it is a deeper, more agonizing",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "DARLINGTON",
+          "RUINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "unexplained, darlingtons, historical",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 124,
+      "text": "shame for his own wasted life. Unable to physically escape his own history, he seeks comfort in the material objects he preserved from those",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MATERIAL",
+          "OBJECTS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 125,
+      "text": "days. Exhibit six, the silver. Stevens sits meticulously polishing a silver dish.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SITS",
+          "METICULOUSLY",
+          "POLISHING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 126,
+      "text": "He is resting in a quiet tea room in Taunton, looking back on the height of his career. He claims that the exceptional unmatched quality of his silver polishing",
+      "design": {
+        "type": "place",
+        "kicker": "",
+        "emphasis": [
+          "EXCEPTIONAL",
+          "UNMATCHED",
+          "QUALITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 127,
+      "text": "actually eased Lord Halifax's diplomatic talks with the Nazi ambassador Ribbentrop during a crucial visit to Darlington Hall.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "HALIFAX",
+          "DIPLOMATIC"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "diplomatic, ambassador, ribbentrop",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 128,
+      "text": "He notes that Ribbentrop, a man architecting the expansion of the Third Reich, was so deeply",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "THIRD",
+          "REICH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "architecting, ribbentrop, expansion",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 129,
+      "text": "impressed by the gleam of the silver that it put him in a more receptive,",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "IMPRESSED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 130,
+      "text": "relaxed frame of mind. This proves Stevens actively facilitated Nazi appeasement and takes distinct monstrous pride in his material contribution",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "FACILITATED",
+          "NAZI",
+          "APPEASEMENT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "contribution, facilitated, appeasement",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 131,
+      "text": "to it. He views the shining silver as his personal hard-won triumph from the realm of global fascism. He is simply finding profound meaning in his highly specific",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PERSONAL",
+          "HARD-WON",
+          "TRIUMPH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 132,
+      "text": "craft. The silver was his sole undisputed domain. Due to politics, fascism, the looming threat of a second world war, these massive forces",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SOLE",
+          "UNDISPUTED",
+          "DOMAIN"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 133,
+      "text": "belong to the gentleman upstairs. We must introduce a severe honest criticism of the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SEVERE",
+          "HONEST",
+          "CRITICISM"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 134,
+      "text": "account we are reading here. Lord Darlington's Nazi ties reach you, the listener,",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LORD",
+          "DARLINGTON",
+          "NAZI"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlingtons, listener, account",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 135,
+      "text": "only through Stevens's highly filtered, meticulously sanitized report. Because we only see the gleam of the silver and here's Stevens's polite,",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "HERE",
+          "STEVENS",
+          "POLITE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "stevenss, only, meticulously",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 136,
+      "text": "measured rationalizations, Darlington's guilt can feel much softer and far less violent than it actually was.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MEASURED",
+          "RATIONALIZATIONS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "rationalizations, darlingtons, measured",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 137,
+      "text": "The brutal reality of platforming fascists is insulated by the polite vocabulary of domestic service.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PLATFORMING",
+          "FASCISTS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 138,
+      "text": "Stevens explicitly defends Darlington in his account, claiming that post-war accusations",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "EXPLICITLY",
+          "DEFENDS",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "accusations, explicitly, darlington",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 139,
+      "text": "of anti-semitism or fascism against his master are salacious Yet",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "FASCISM",
+          "AGAINST"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "anti-semitism, salacious, fascism",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 140,
+      "text": "in the very same breath, he casually admits that Sir Oswald Mosley, the violent leader of the British Union of Fascists, and his black shirts, visited the house on multiple",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "SIR",
+          "OSWALD",
+          "MOSLEY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "casually, fascists, multiple",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 141,
+      "text": "occasions. We agree Stevens uses the perfection of material objects to entirely blind himself to the imperfection and danger of the men using",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AGREE",
+          "STEVENS",
+          "USES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "imperfection, occasions., perfection",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 142,
+      "text": "them. What remains unexplained is where the moral line between a servant merely doing his job and an act of accomplice to history's villains is finally drawn.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "HISTORY",
+          "VILLAINS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 143,
+      "text": "This willful, desperate blindness to politics was shattered when the political reality violently invaded his own staff quarters.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "DESPERATE",
+          "BLINDNESS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 144,
+      "text": "Exhibit seven, Ruth and Sarah. Two young sobbing maids stand clutching each other in the pantry.",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "SARAH"
+        ],
+        "items": [
+          "EXHIBIT SEVEN",
+          "RUTH",
+          "SARAH"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 145,
+      "text": "It is 1932. Lord Darlington calls Stevens into a study and orders him to instantly dismiss the two Jewish maids, Ruth and Sarah, strictly because",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "CALLS"
+        ],
+        "items": [
+          "JEWISH MAIDS",
+          "RUTH",
+          "SARAH"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 146,
+      "text": "of their religion. Stevens executes the cruel order without a word. Miss Kenton is furious. She confronts Stevens in the corridor.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "CONFRONTS",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "stevens, religion., confronts",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 147,
+      "text": "Says she will resign her post in protest, but ultimately she stays. This proves Stevens willingly executed a prejudiced,",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "WILLINGLY",
+          "EXECUTED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "ultimately, prejudiced, willingly",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 148,
+      "text": "deeply cruel order without a single word of push back. He prioritized blind obedience to his aristocratic master over basic human morality.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PRIORITIZED",
+          "BLIND",
+          "OBEDIENCE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 149,
+      "text": "He opposed it internally in the silent confines of his own mind. His account states clearly that his every instinct opposed the",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EVERY",
+          "INSTINCT",
+          "OPPOSED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 150,
+      "text": "idea of their dismissal. But the rigid, unyielding structure of his world gave him no vocabulary or authority to defy his employer.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "UNYIELDING",
+          "STRUCTURE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 151,
+      "text": "He delivers the devastating dismissal to Miss Kenton in a cold, entirely business-like manner. He intentionally, aggressively masks his internal",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "business-like, intentionally, aggressively",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 152,
+      "text": "We must look at the second scene of this exhibit in full. Miss Kenton stands perfectly still in her parlor, looking through the cold window glass at a great expanse",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON",
+          "STANDS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "perfectly, exhibit, looking",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 153,
+      "text": "of gray fog gathering outside. It is years later. She's speaking to Stevens, and she finally admits the humiliating truth about her failure",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "SPEAKING",
+          "TO",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "humiliating, gathering, outside.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 154,
+      "text": "to resign over the maids. She tells him it was simple cowardice. She had no family left to take her in, no money saved in the bank, and she was",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SIMPLE",
+          "COWARDICE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 155,
+      "text": "terrified of walking out of the iron gates of Darlington Hall and having nowhere in the world to go. I argue this second scene proves they both knew the act was a profound",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "HALL"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, terrified, profound",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 156,
+      "text": "moral atrocity. Yet, they both actively chose the comfort of their positions. I argue this raw confession reveals the terrifying vulnerability and",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "TERRIFYING",
+          "VULNERABILITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 157,
+      "text": "total lack of agency inherent in working-class lives of that era. defying a lord meant instant destitution.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "INSTANT",
+          "DESTITUTION"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 158,
+      "text": "And Stevens callously reminds her that she used to threaten to resign all the time over trivial matters, completely invalidating her moral pain.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "CALLOUSLY",
+          "REMINDS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "invalidating, completely, callously",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 159,
+      "text": "We agree that dismissal of the maids was the moral failure that permanently fractured the foundational trust between Stevens and Miss Kenton.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "foundational, permanently, dismissal",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 160,
+      "text": "What remains unexplained is why Stevens could not offer her even a tiny sliver of shared outrage in private.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "REMAINS",
+          "UNEXPLAINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "unexplained, private., remains",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 161,
+      "text": "The emotional distance he aggressively enforced soon led to a desperate, almost violent attempt by Miss Kenton to breach its defenses.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "aggressively, emotional, desperate",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 162,
+      "text": "Exhibit 8. The book in the pantry. A woman's hand clamps down on a book gripped tightly in a man's fingers.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "EXHIBIT",
+          "8"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 163,
+      "text": "Miss Kenton has been trying to humanize Stevens's dark, austere workspace for weeks. She brings vases of bright flowers to liven up his parlor,",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "HUMANIZE",
+          "STEVENS",
+          "DARK"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "workspace, humanize, stevenss",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 164,
+      "text": "which he strictly and coldly rejects. Later, she enters his private pantry uninvited. He is sitting in a chair reading under a lamp.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PRIVATE",
+          "PANTRY",
+          "UNINVITED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 165,
+      "text": "She invades his personal space, corners him against the wall, and physically prizes the book from his tight grip to see what he is She discovers it",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PERSONAL",
+          "SPACE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 166,
+      "text": "is a sentimental romance novel, a simple love story. This physical intrusion proves his absolute terror of intimacy.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PHYSICAL",
+          "INTRUSION",
+          "PROVES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 167,
+      "text": "He treats her touch and her discovery of the book like a violent assault on his carefully constructed alibi of emotionless duty.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "VIOLENT",
+          "ASSAULT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 168,
+      "text": "The pantry is his last remaining sanctuary in a massive house where he is constantly on display. The romantic book is a private unspoken vulnerability",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PRIVATE",
+          "UNSPOKEN",
+          "VULNERABILITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 169,
+      "text": "he simply cannot bear to have exposed. His reaction is immediate, panicked, and desperate. He lies directly to her face, claiming that he is reading",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "REACTION"
+        ],
+        "items": [
+          "IS IMMEDIATE",
+          "PANICKED",
+          "DESPERATE"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 170,
+      "text": "the romance novel strictly to maintain his command of the English language. We agree this tense moment in the pantry was a critical turning point where Stevens",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "ENGLISH",
+          "LANGUAGE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "language., strictly, maintain",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 171,
+      "text": "violently slammed the heavy door on a shared life with Miss Kenton. What remains",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "violently, slammed, kenton.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 172,
+      "text": "unexplained is the sheer bottomless depth of the fear that drove his reaction.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "SHEER",
+          "BOTTOMLESS",
+          "DEPTH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 173,
+      "text": "The physical journey away from the grand house in the present day eventually strands him in a place where the foundational rules of his entire life are challenged by commoners.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PHYSICAL",
+          "JOURNEY",
+          "AWAY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 174,
+      "text": "Exhibit nine. Moscombe. Light spills across a lamplit table inside a small crowded country cottage. Stevens has run out of petrol in the dark and is taken",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "CROWDED",
+          "COUNTRY",
+          "COTTAGE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 175,
+      "text": "in by the rural villagers of Moscombe. Because of his highly polished diction, his tailored suit, and the expensive American Ford parked outside, the",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "EXPENSIVE",
+          "AMERICAN",
+          "FORD"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "villagers, moscombe., expensive",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 176,
+      "text": "working-class locals mistake him for a highborn gentleman. A local man named Harry Smith leans across the table and passionately declares that true dignity doesn't belong",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "NAMED",
+          "HARRY",
+          "SMITH"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "working-class, passionately, gentleman.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 177,
+      "text": "to wealthy lords or gentlemen born into power. True dignity, Smith argues, belongs to free men who vote and take democratic",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "WEALTHY",
+          "LORDS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "democratic, gentlemen, wealthy",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 178,
+      "text": "responsibility for the fate of their country. This proves Stevens's entire worldview is obsolete and profoundly undemocratic.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "ENTIRE",
+          "WORLDVIEW"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "responsibility, undemocratic., profoundly",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 179,
+      "text": "He is a relic hiding from the responsibilities of a free society. He's a captive audience to modern people who simply cannot understand the complex,",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "CAPTIVE",
+          "AUDIENCE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 180,
+      "text": "heavy burden of absolute loyalty to a great household. He views the villager's concept of democratic dignity as hopelessly naive.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "ABSOLUTE",
+          "LOYALTY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 181,
+      "text": "Yet Stevens allows the deception to continue unabated. When a villager asks him directly if he was in politics, recalling a politician named Stevens",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "POLITICIAN",
+          "NAMED",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "stevens, politician, deception",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 182,
+      "text": "who spoke sensibly on the wireless during the war, Stevens remains completely He actively allows them to believe the illusion that he was a great",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS",
+          "REMAINS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "completely, sensibly, wireless",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 183,
+      "text": "man of influence. We agree Stevens realizes his definition of dignity is fundamentally incompatible with modern post-war world.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "AGREE",
+          "STEVENS",
+          "REALIZES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "fundamentally, incompatible, influence.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 184,
+      "text": "What remains unexplained is why he permits the villagers to continue their grand illusion about his identity. The illusion comes to a final shattering end on a rainy",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "REMAINS",
+          "UNEXPLAINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 185,
+      "text": "afternoon when he reunites with the woman he drove away 20 years prior. Exhibit 10, the closed door and the pier.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "20",
+          "YEARS",
+          "PRIOR"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 186,
+      "text": "Stevens sits on a damp wooden bench on Weymouth Pier as the colored evening lights flicker on against the dusk.",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "WEYMOUTH",
+          "PIER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "weymouth, stevens, colored",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 187,
+      "text": "The timeline converges here in a brutal parallel. In 1936, after a frantic young man named Cardinal warned Stevens that Lord Darlington was",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "CARDINAL",
+          "WARNED",
+          "STEVENS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "darlington, converges, parallel.",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 188,
+      "text": "being actively used as a pawn by the Nazis, Stevens ignored the warning to attend to the port. That same night, Miss Kenton wept bitterly",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "MISS",
+          "KENTON",
+          "WEPT"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "actively, bitterly, stevens",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 189,
+      "text": "behind her closed door because she had just accepted a proposal from another man. And Stevens, standing in the dark corridor outside her door, chose to",
+      "design": {
+        "type": "list",
+        "kicker": "",
+        "emphasis": [
+          "STEVENS"
+        ],
+        "items": [
+          "STEVENS",
+          "ST",
+          "ING IN"
+        ],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 190,
+      "text": "walk away rather than knock. Now 20 years later in Weymouth, she admits to him",
+      "design": {
+        "type": "place",
+        "kicker": "",
+        "emphasis": [
+          "20",
+          "YEARS",
+          "LATER"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 191,
+      "text": "that she sometimes thinks of a life they might have had together, a better life.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "BETTER",
+          "LIFE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 192,
+      "text": "But then she gets on a bus to go back to her husband, leaving Stevens standing in the rain. This proves his entire life was a wasted, hollow sacrifice to a false",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "LEAVING",
+          "STEVENS",
+          "STANDING"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "sacrifice, standing, husband",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 193,
+      "text": "master. He gave up the woman weeping behind the door to serve a man eating fascism, culminating in him sitting completely alone in the dark",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "WOMAN",
+          "WEEPING",
+          "BEHIND"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 194,
+      "text": "on a seaside pier. It proves he has finally achieved a moment of pure agonizing clarity. He stops running, stops rationalizing his",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "PURE",
+          "AGONIZING",
+          "CLARITY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 195,
+      "text": "master's politics and faces the absolute truth of his choices. He sits on the bench and a stranger, a retired footman, sits next to him in the fading light.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MASTER",
+          "POLITICS"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 196,
+      "text": "Stevens completely breaks down. He confesses to this stranger, crying as he admits he trusted Lord Darlington He",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "TRUSTED",
+          "LORD",
+          "DARLINGTON"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "completely, darlington, confesses",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 197,
+      "text": "says he gave the man his very best years and now he cannot even claim he made his own mistakes. He asked the stranger with total despair, \"What dignity",
+      "design": {
+        "type": "quote",
+        "kicker": "",
+        "emphasis": [
+          "TOTAL",
+          "DESPAIR"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 198,
+      "text": "is there in that?\" We agree he sacrificed his only chance at",
+      "design": {
+        "type": "quote",
+        "kicker": "",
+        "emphasis": [
+          "ONLY",
+          "CHANCE"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 199,
+      "text": "love for a master who was historically and morally unworthy of it.",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "MORALLY",
+          "UNWORTHY"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 200,
+      "text": "What remains unexplained is how a man begins his life again when the evening is all that remains. Stevens constructed a flawless",
+      "design": {
+        "type": "statement",
+        "kicker": "",
+        "emphasis": [
+          "REMAINS",
+          "UNEXPLAINED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    },
+    {
+      "i": 201,
+      "text": "mechanical life to avoid the terror of human consequence. Lord Darlington's fascist sympathies were the direct result of men like Stevens giving him unquestioning",
+      "design": {
+        "type": "imagefocus",
+        "kicker": "",
+        "emphasis": [
+          "DARLINGTON",
+          "FASCIST",
+          "SYMPATHIES"
+        ],
+        "items": [],
+        "compare": null,
+        "image": {
+          "subject": "unquestioning, consequence., darlingtons",
+          "style": "card"
+        }
+      }
+    },
+    {
+      "i": 202,
+      "text": "power and polishing the silver while the world burned.",
+      "design": {
+        "type": "punchline",
+        "kicker": "",
+        "emphasis": [
+          "WORLD",
+          "BURNED"
+        ],
+        "items": [],
+        "compare": null,
+        "image": null
+      }
+    }
+  ]
+}

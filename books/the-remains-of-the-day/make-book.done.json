@@ -1,0 +1,36 @@
+{
+  "status": "done",
+  "startedAt": "2026-12-01T15:31:37.296Z",
+  "at": "2026-12-02T05:32:16.179Z",
+  "config": "config.vox.json",
+  "configSha256": "4b1712255dadcce3eae90d2d6975e7a97cc0d3ff5444b465701d7d404b06d5fa",
+  "inputs": {
+    "storyboard": {
+      "path": "books/the-remains-of-the-day/designs.json",
+      "sha256": "90a5187e2ac77d7ed388eb4f434a4f7a85435b14fa98f523b97431e6fd56bec8"
+    },
+    "storyBible": {
+      "path": "books/the-remains-of-the-day/story-bible.json",
+      "sha256": "fb56a60a7d75ef32fe30fe97017800edb525ebb424d05710bc0375a16cc1d28c"
+    },
+    "motifs": {
+      "path": "books/the-remains-of-the-day/motifs.json",
+      "sha256": null
+    },
+    "vtt": {
+      "path": "public/captions/the-remains-of-the-day.vtt",
+      "sha256": "753535cec735138c7c407f1f26483c1dba0e210788f35bcbd2a1a22e9ce53a54"
+    },
+    "audio": {
+      "path": "public/audio/the-remains-of-the-day.mp3",
+      "sha256": "ee84d24a0543a14b85e3bd05ce47e4eeaa58d89198bdfa7340ab77d17f12f368"
+    },
+    "singleRelation": {
+      "path": "books/the-remains-of-the-day/single-relation/active.json",
+      "sha256": null
+    }
+  },
+  "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+  "previewOnly": false,
+  "skipPack": true
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "the-remains-of-the-day",
+  "title": "The Remains of the Day",
+  "author": "Kazuo Ishiguro",
+  "genre": "fiction",
+  "engine": "vox",
+  "engineRationale": "Book profile (moderate): the past world must be seen (essential, 1956) → period realism favours Vox",
+  "engineDecidedBy": "book-profile",
+  "engineProfile": {
+    "kind": "fiction",
+    "world": "period",
+    "era": 1956,
+    "realPeople": false,
+    "format": "story",
+    "violence": "none",
+    "minorHarm": false,
+    "mustSee": [
+      "Stevens in butler livery serving at Darlington Hall",
+      "the 1923 conference dinner while his father dies upstairs",
+      "Miss Kenton and Stevens over evening cocoa in her parlour",
+      "the 1956 motoring trip in the borrowed Ford through the West Country",
+      "the rainy bus stop farewell with Mrs Benn"
+    ],
+    "periodLook": "essential",
+    "ideaDensity": "balanced"
+  },
+  "bgTint": true,
+  "engineCheck": {
+    "at": "2026-12-01",
+    "fit": "vox",
+    "confidence": "strong",
+    "voxScore": 19.4,
+    "antidoteScore": 4.1,
+    "signals": {
+      "year": 1.2,
+      "history": 3.6,
+      "second": 2.4,
+      "abstract": 4.1,
+      "sensitive": 4.3,
+      "era": 1936,
+      "words": 4196
+    },
+    "reasons": [
+      "real-world / dated references (1.2 years, 3.6 history terms per 1k words) → photoreal shows the actual world (Vox)",
+      "set around 1936 → period realism favours Vox"
+    ],
+    "risks": [],
+    "confirmed": false
+  },
+  "audioSource": "public/audio/the-remains-of-the-day.mp3",
+  "engineSwitchAfterAudio": [
+    {
+      "from": "antidote",
+      "to": "vox",
+      "at": "2026-11-30T16:31:24.119Z",
+      "operator": "the remains of the day için tekrar herlşeyi yeniden başlatır mısın? En son güncel geliştirmelere göre"
+    }
+  ],
+  "engineRubric": {
+    "pick": "vox",
+    "confidence": "moderate",
+    "voxScore": 20,
+    "antidoteScore": 0,
+    "reasons": [
+      "the past world must be seen (essential, 1956) → period realism favours Vox"
+    ],
+    "risks": []
+  },
+  "pages": 245,
+  "opening": {
+    "hook": "contrast",
+    "naming": "after",
+    "promise": "bet",
+    "at": "2026-11-30T16:31:25.339Z",
+    "by": "opening-grammar"
+  },
+  "form": {
+    "key": "case",
+    "part": "EXHIBIT",
+    "at": "2026-11-30T16:31:25.340Z",
+    "by": "agent",
+    "why": "Stevens narrates his own life as a defence; every memory he offers (the conference night, the dismissed maids, the cocoa evenings) is evidence that contradicts his account, and the listener must reconstruct what really happened",
+    "parts": [
+      "The portrait",
+      "Dignity",
+      "The porcelain figure",
+      "The 1923 conference",
+      "The denial",
+      "The silver",
+      "Ruth and Sarah",
+      "The book in the pantry",
+      "Moscombe",
+      "The closed door and the pier"
+    ]
+  },
+  "skin": {
+    "caption": "bar",
+    "plate": "accent",
+    "font": "condensed",
+    "at": "2026-11-30T16:31:27.138Z",
+    "by": "book-skin"
+  }
+}

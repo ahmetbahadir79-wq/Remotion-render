@@ -1,0 +1,25 @@
+{
+  "reason": "Operator ordered 2026-11-30: restart The Remains of the Day from scratch on the latest god-mode code (old pin 1313d9b1 was 153 commits behind)",
+  "at": "2026-11-30T16:29:45.922Z",
+  "retired": [
+    "C:\\Users\\savas\\Cursor\\Remotion\\wt-book-the-remains-of-the-day-old-1313d9b1"
+  ],
+  "started": [
+    {
+      "checkout": "C:\\Users\\savas\\Cursor\\Remotion\\wt-book-the-remains-of-the-day-old-1313d9b1",
+      "evidence": [
+        "25 pipeline step(s), last \"render\" at 1313d9b1 2026-11-11T04:46",
+        "5 authored storyboard chunk(s)",
+        "config.antidote.json",
+        "art.json",
+        "out/the-remains-of-the-day.mp4",
+        "a GitHub render state"
+      ]
+    }
+  ],
+  "copied": [
+    "books/the-remains-of-the-day/book.json",
+    "books/the-remains-of-the-day/prompt.notebooklm.md",
+    "public/audio/the-remains-of-the-day.mp3"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "note": "production-guard.js: which code each pipeline step ran on",
+  "runs": [
+    {
+      "step": "storyboard prep",
+      "at": "2026-12-01T09:57:55.487Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 2,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard merge",
+      "at": "2026-12-01T10:45:16.696Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard merge",
+      "at": "2026-12-01T10:45:33.036Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "make-book",
+      "at": "2026-12-01T10:45:46.091Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard prep",
+      "at": "2026-12-01T11:13:13.356Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard merge",
+      "at": "2026-12-01T11:13:23.381Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "make-book",
+      "at": "2026-12-01T11:13:30.833Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 3,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard merge",
+      "at": "2026-12-01T14:51:09.247Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "make-book",
+      "at": "2026-12-01T14:51:53.148Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "storyboard merge",
+      "at": "2026-12-01T15:31:17.585Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "make-book",
+      "at": "2026-12-01T15:31:37.152Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "mute-test prep final",
+      "at": "2026-12-02T05:33:37.163Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "mute-test prep final",
+      "at": "2026-12-02T05:34:05.339Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 5,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "preview-ready",
+      "at": "2026-12-02T06:22:25.696Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 6,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "render",
+      "at": "2026-12-02T11:28:33.968Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 9,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    },
+    {
+      "step": "render",
+      "at": "2026-12-02T11:36:39.924Z",
+      "head": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "scriptsTree": "987f2355ff71fdd4ccf83f59d4a40325643acc0e",
+      "srcTree": "c75a3f7939aeb750c8e7cbe180ff7237de16172d",
+      "behindOrigin": 9,
+      "linkedWorktree": true,
+      "dirty": 0,
+      "allowReason": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "the-remains-of-the-day",
+  "at": "2026-12-01T09:57:40.230Z",
+  "input": {
+    "sha256": "753535cec735138c7c407f1f26483c1dba0e210788f35bcbd2a1a22e9ce53a54",
+    "source": "public/captions/the-remains-of-the-day.vtt"
+  },
+  "corpus": 57,
+  "policy": {
+    "reviewRunsPer1000": 0.6
+  },
+  "runs": {
+    "per1000": 0,
+    "said": []
+  },
+  "answerWords": 0.5,
+  "style": {
+    "nn": "frederick-douglass-prophet-of-freedom",
+    "sim": 0.694
+  },
+  "topic": {
+    "nn": "the-correspondent",
+    "sim": 0.192
+  },
+  "channelMedian": {
+    "runs": 1.2,
+    "answerWords": 9.6,
+    "style": 0.583,
+    "topic": 0.267
+  },
+  "verdict": "OK"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "the-remains-of-the-day",
+  "hook": "HE SAW EVERYTHING",
+  "grammarSig": "ce5b9c806ef000bf",
+  "ok": true,
+  "at": "2026-12-02T06:38:39.150Z",
+  "variants": [
+    {
+      "letter": "A",
+      "file": "out/thumbnail-the-remains-of-the-day.png",
+      "sha256": "d370bc988e1a8c1185178aa41683eff7c81f195cf3f6e5df8d8fa93f70d95c15",
+      "hookVisible": true,
+      "changedPct": 5.87,
+      "detail": "5.87% of pixels change with the hook (visible ≥ 0.8%)",
+      "letterboxBlankPct": 0,
+      "letterboxWarning": false,
+      "browse168": {
+        "browseOk": false,
+        "contrastStd168": 36.59,
+        "dynamicRange168": 76,
+        "edgeDensity168": 14.39,
+        "hookChanged168Pct": 6.62,
+        "detail": "168×94 std=36.59 range=76 fill=14.39% hook=6.62%"
+      }
+    },
+    {
+      "letter": "B",
+      "file": "out/thumbnail-the-remains-of-the-day-b.png",
+      "sha256": "ce900b5aa4f349c1f858fc64ed36aad041009ab7c861ff367b261de6d08a2ed1",
+      "hookVisible": true,
+      "changedPct": 4.69,
+      "detail": "4.69% of pixels change with the hook (visible ≥ 0.8%)",
+      "letterboxBlankPct": 0,
+      "letterboxWarning": false,
+      "browse168": {
+        "browseOk": true,
+        "contrastStd168": 40.43,
+        "dynamicRange168": 97,
+        "edgeDensity168": 20.84,
+        "hookChanged168Pct": 5.12,
+        "detail": "168×94 std=40.43 range=97 fill=20.84% hook=5.12%"
+      }
+    },
+    {
+      "letter": "C",
+      "file": "out/thumbnail-the-remains-of-the-day-c.png",
+      "sha256": "57d0dfc77b3cb5fbe5afcbf5bf1aeaa3f5dbbabc9dc79a37f84a8f117de04e64",
+      "hookVisible": true,
+      "changedPct": 9.4,
+      "detail": "9.40% of pixels change with the hook (visible ≥ 0.8%)",
+      "letterboxBlankPct": 0,
+      "letterboxWarning": false,
+      "browse168": {
+        "browseOk": true,
+        "contrastStd168": 55.87,
+        "dynamicRange168": 175,
+        "edgeDensity168": 29.12,
+        "hookChanged168Pct": 10.22,
+        "detail": "168×94 std=55.87 range=175 fill=29.12% hook=10.22%"
+      }
+    }
+  ]
+}

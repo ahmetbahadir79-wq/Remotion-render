@@ -1,0 +1,38 @@
+{
+  "runs": [
+    {
+      "label": "final",
+      "date": "2026-12-02T06:21:58.591Z",
+      "n": 30,
+      "totals": {
+        "CORRECT": 25,
+        "ADDS": 19,
+        "TEXT_ONLY": 8,
+        "NEUTRAL": 5,
+        "NONE": 3,
+        "EXPLAINS": 2
+      },
+      "bars": {
+        "wrongPer30": 1,
+        "deadPer30": 5,
+        "addsTarget": 0.6
+      },
+      "pass": true,
+      "sample": "fresh",
+      "sealed": true,
+      "sealSha256": "0293a0bcfe25d6275ae8886c025eccf9fbd82bf94caf2d95f508c0232f86ab07",
+      "verdict": true,
+      "dead": 3,
+      "addsTargetMet": true,
+      "evidenceSha256": "025588cb386ef736bf0580a9a036be97da82c68e2ae2a25c7d7fa8e067f15881",
+      "binding": "BOUND",
+      "imageBeats": 25,
+      "imageAdds": 19,
+      "addsAll": 63,
+      "configSha256": "4b1712255dadcce3eae90d2d6975e7a97cc0d3ff5444b465701d7d404b06d5fa",
+      "renderInputHash": "e73b3d655565bc45",
+      "codeHead": "5db125ce14a8faf9685c8eb9324a66fc0120e3cc",
+      "framesConfigSha": "4b1712255dadcce3"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "bible": {
+    "slug": "the-remains-of-the-day",
+    "world": {
+      "era": "1923–1956",
+      "eraEvidence": "stated years: the 1923 conference, 1932 dismissal of the maids, 1936 Ribbentrop meeting, July 1956 motoring trip",
+      "worldId": "darlington-hall-england",
+      "approxYear": 1936,
+      "setting": "Darlington Hall, a grand English country house near Oxford, in the 1920s-1930s; and the West Country roads, towns and seaside of July 1956 (Salisbury, Mortimer's Pond in Dorset, Taunton, Moscombe in Devon, Weymouth).",
+      "register": "restrained English period drama: muted, formal, candlelit interiors and grey summer light; no melodrama",
+      "forbid": [
+        "phone",
+        "codeWindow",
+        "laptopMockup",
+        "rocketLaunch",
+        "funnelMetrics",
+        "dollarExchange",
+        "subway",
+        "alarmClock",
+        "medical",
+        "coffee"
+      ]
+    },
+    "visualProvenance": {
+      "bookId": "the-remains-of-the-day",
+      "worldId": "darlington-hall-england",
+      "allowedMotifs": ["road", "car", "door", "book", "mirror", "home", "notes", "clock", "heart", "war", "balance", "mask", "shield", "photo", "food"],
+      "forbiddenMotifs": ["phone", "codeWindow", "laptopMockup", "rocketLaunch", "subway", "coffee"],
+      "allowedCharacters": ["stevens", "kenton", "darlington", "father", "farraday", "lewis", "dupont", "cardinal", "ruth", "sarah", "wakefield", "meredith", "mortimer", "halifax", "ribbentrop", "mosley", "pond-man", "harry-smith", "villagers", "stranger"],
+      "allowedLocations": ["library", "great-hall", "staircase", "dining-room", "smoking-room", "pantry", "kenton-parlour", "father-attic", "lawn-summerhouse", "salisbury-guesthouse", "country-road", "mortimers-pond", "taunton-tearoom", "moscombe-cottage", "bus-stop", "weymouth-pier"],
+      "allowedProps": ["silver tray of port", "polished silver dish", "feather duster", "step-ladder", "Miss Kenton's letter", "Mr Farraday's Ford", "tea tray", "porcelain figure", "sentimental novel", "vase of flowers", "water can", "character references", "oil lamp"]
+    },
+    "cast": {
+      "stevens": {
+        "name": "Stevens",
+        "role": "the butler of Darlington Hall for over thirty years; the narrator whose account is on trial",
+        "look": "an English butler in his late fifties in 1956 (early thirties in the 1920s), tall and very upright, neatly combed dark hair greying at the temples, clean-shaven, composed expressionless face, in a black tailcoat, starched white wing-collar shirt and grey striped trousers indoors, or a dark three-piece travelling suit and hat on the road",
+        "variant": {}
+      },
+      "kenton": {
+        "name": "Miss Kenton",
+        "role": "the housekeeper of Darlington Hall 1922–1936, later Mrs Benn; the woman Stevens lets go",
+        "look": "an English housekeeper in her thirties in the 1930s (in her fifties in 1956), slim and upright, dark brown hair pinned up, intelligent direct eyes, in a plain dark long-sleeved housekeeper's dress with a white collar and a ring of keys; in 1956 a modest grey coat and hat, fine lines on her face",
+        "variant": {}
+      },
+      "darlington": {
+        "name": "Lord Darlington",
+        "role": "Stevens's master, an English aristocrat who hosts appeasement talks and is used by the Nazis",
+        "look": "an English lord in his fifties in the 1920s-30s, tall and slender with a pronounced stoop, entirely grey hair, long gentle face, in an impeccable dark Savile Row suit or black evening dress with white tie",
+        "variant": {}
+      },
+      "father": {
+        "name": "William Stevens",
+        "role": "Stevens's father, a once-great butler, under-butler at Darlington Hall in his seventies",
+        "look": "an English under-butler aged seventy-two, stooped by arthritis, craggy deeply lined face, thin white hair, in an old-fashioned black butler's tailcoat and white shirt",
+        "variant": {}
+      },
+      "farraday": {
+        "name": "Mr Farraday",
+        "role": "the wealthy American who owns Darlington Hall in 1956 and lends Stevens his Ford",
+        "look": "a relaxed American gentleman in his forties in 1956, short neat hair, easy smile, in a light 1950s sports jacket and open collar, lounging",
+        "variant": {}
+      },
+      "lewis": {
+        "name": "Mr Lewis",
+        "role": "the American senator who calls Darlington an amateur at the 1923 conference",
+        "look": "a stocky energetic American senator in his fifties in 1923, slicked hair, in black evening dress, standing at a banquet table with a raised glass",
+        "variant": {}
+      },
+      "dupont": {
+        "name": "Monsieur Dupont",
+        "role": "the French delegate at the 1923 conference",
+        "look": "an elderly bearded French statesman in 1923, bald on top, in black evening dress, wincing on bandaged aching feet",
+        "variant": {}
+      },
+      "cardinal": {
+        "name": "Reginald Cardinal",
+        "role": "Lord Darlington's godson, a young journalist who warns that Darlington is a Nazi pawn",
+        "look": "a young English journalist in his late twenties in 1936, round spectacles, untidy fair hair, in a rumpled tweed suit, clutching a leather attaché case to his chest",
+        "variant": {}
+      },
+      "ruth": {
+        "name": "Ruth",
+        "role": "one of the two Jewish maids dismissed in 1932",
+        "look": "a young English housemaid around twenty in 1932, dark hair under a white cap, in a black maid's dress with a white apron",
+        "variant": {}
+      },
+      "sarah": {
+        "name": "Sarah",
+        "role": "one of the two Jewish maids dismissed in 1932",
+        "look": "a young English housemaid around twenty in 1932, light brown hair under a white cap, in a black maid's dress with a white apron",
+        "variant": {}
+      },
+      "wakefield": {
+        "name": "Mrs Wakefield",
+        "role": "an American guest of Mr Farraday who asks Stevens whether he served Lord Darlington",
+        "look": "an elegant American woman in her fifties in the 1950s, set grey hair, in a tailored 1950s suit with pearls",
+        "variant": {}
+      },
+      "meredith": {
+        "name": "Dr Meredith",
+        "role": "the doctor who attends Stevens's father",
+        "look": "an English country doctor in his sixties in the 1920s, grey moustache, in a dark three-piece suit with a doctor's leather bag",
+        "variant": {}
+      },
+      "mortimer": {
+        "name": "Mrs Mortimer",
+        "role": "the cook of Darlington Hall who weeps at the father's deathbed",
+        "look": "a stout English cook in her fifties in 1923, red cheeks, hair tied back, in a grease-stained white kitchen apron over a dark dress",
+        "variant": {}
+      },
+      "halifax": {
+        "name": "Lord Halifax",
+        "role": "the British statesman who meets Ribbentrop at Darlington Hall",
+        "look": "a very tall, thin, bald English statesman in his fifties in the 1930s, long solemn face, in a dark formal suit",
+        "variant": {}
+      },
+      "ribbentrop": {
+        "name": "Ribbentrop",
+        "role": "the German ambassador whom Darlington receives",
+        "look": "a German diplomat in his forties in the 1930s, slicked-back grey-blond hair, cold handsome face, in a sharp double-breasted dark suit",
+        "variant": {}
+      },
+      "mosley": {
+        "name": "Sir Oswald Mosley",
+        "role": "the leader of the British Union of Fascists who visits Darlington Hall",
+        "look": "an English politician in his thirties in the 1930s, dark slicked hair, thin moustache, in a black fascist-style shirt and dark trousers",
+        "variant": {}
+      },
+      "pond-man": {
+        "name": "the man at Mortimer's Pond",
+        "role": "a working-class local who asks Stevens whether he worked for Lord Darlington",
+        "look": "an English working man in his fifties in 1956, weathered face, flat cap, rolled shirtsleeves and braces",
+        "variant": {}
+      },
+      "harry-smith": {
+        "name": "Harry Smith",
+        "role": "the Moscombe villager who says dignity belongs to free men who vote",
+        "look": "a small middle-aged English villager in 1956, intense face with a furrowed brow, in a worn tweed jacket and collarless shirt",
+        "variant": {}
+      },
+      "villagers": {
+        "name": "the Moscombe villagers",
+        "role": "the people of Moscombe who take Stevens for a gentleman",
+        "look": "a group of English Devon villagers in 1956, farmers and their wives in plain worn clothes, gathered around a cottage table",
+        "variant": {}
+      },
+      "stranger": {
+        "name": "the stranger on the pier",
+        "role": "a retired footman who sits beside Stevens on Weymouth pier",
+        "look": "a retired English footman in his late sixties in 1956, kindly round face, flat cap and an old overcoat",
+        "variant": {}
+      }
+    },
+    "places": {
+      "library": { "set": "library", "look": "the Darlington Hall library: tall bookshelves, a wooden step-ladder, an oil portrait in a gilt frame, dust motes in shafts of sunlight" },
+      "great-hall": { "set": "room", "look": "the stone great hall of an English country house, a vast empty floor, tall windows, portraits on panelled walls" },
+      "staircase": { "set": "room", "look": "the grand oak staircase of Darlington Hall at night, lamplight on the banister" },
+      "dining-room": { "set": "room", "look": "a long candlelit banquet table of the 1920s with white linen, silver and crystal, delegates in evening dress" },
+      "smoking-room": { "set": "room", "look": "a wood-panelled smoking room with leather armchairs and a thick oak door" },
+      "pantry": { "set": "kitchen", "look": "the butler's pantry: a small austere room, a single lamp, a wooden chair, shelves of silver" },
+      "kenton-parlour": { "set": "room", "look": "the housekeeper's parlour: a small plain room with a window, a little table, a vase of flowers" },
+      "father-attic": { "set": "bedroom", "look": "a bare attic servant's room with an iron bed and an oil lamp" },
+      "lawn-summerhouse": { "set": "horizon", "look": "a wide English lawn leading to a summerhouse, four stone flagstones set in the grass as steps, afternoon sun" },
+      "salisbury-guesthouse": { "set": "room", "look": "a modest 1950s guest-house room in Salisbury, morning light at the window, rolling countryside beyond" },
+      "country-road": { "set": "highway", "look": "a narrow English West Country lane in July 1956, hedgerows and green rolling hills, a black 1950s Ford saloon" },
+      "mortimers-pond": { "set": "horizon", "look": "a quiet rural pond in Dorset with reeds and trees, a 1950s Ford parked at the edge" },
+      "taunton-tearoom": { "set": "cafe", "look": "a quiet 1950s tea room in Taunton with lace curtains and small tables" },
+      "moscombe-cottage": { "set": "kitchen", "look": "a crowded low-beamed Devon cottage kitchen at night, an oil lamp on a wooden table" },
+      "bus-stop": { "set": "street", "look": "a country bus stop in the rain in 1956, a wooden shelter, wet road" },
+      "weymouth-pier": { "set": "shore", "look": "Weymouth pier at dusk in 1956, wooden benches, strings of coloured bulbs lighting up over the sea" }
+    },
+    "objects": [
+      { "concept": "mirror", "why": "the polished silver Stevens sees himself in; the narration opens and closes on it" },
+      { "concept": "car", "why": "Mr Farraday's Ford: the trip itself, and the gentleman the villagers mistake him for" },
+      { "concept": "notes", "why": "Miss Kenton's letter, the reason for the journey" },
+      { "concept": "door", "why": "the closed door Miss Kenton weeps behind, and the oak door Stevens listens at" },
+      { "concept": "book", "why": "the sentimental novel she prises from his hands" },
+      { "concept": "road", "why": "the West Country motoring trip that frames every memory" },
+      { "concept": "war", "why": "the Nazi appeasement Darlington serves and the war that follows" }
+    ],
+    "signatureObjects": [
+      { "key": "silverTray", "name": "the silver tray of port", "why": "Stevens holds it steady on the staircase the night his father dies; the case's central image of duty over grief" },
+      { "key": "polishedSilver", "name": "the polished silver", "why": "Stevens claims its gleam eased Halifax's talks with Ribbentrop" },
+      { "key": "kentonLetter", "name": "Miss Kenton's letter", "why": "the letter that starts the journey" },
+      { "key": "sentimentalNovel", "name": "the sentimental novel", "why": "the book Miss Kenton prises from his grip in the pantry" }
+    ],
+    "spine": [
+      { "act": "The case is opened", "fromFrame": 0, "claim": "Stevens polished the silver for men who turned out to be monsters; his diary of a 1956 motoring trip is the evidence on trial." },
+      { "act": "Exhibit 1: the portrait", "fromFrame": 2911, "claim": "Mr Farraday's offer of the Ford and Miss Kenton's letter turn a romantic pilgrimage into a staffing errand." },
+      { "act": "Exhibit 2: dignity", "fromFrame": 9010, "claim": "In Salisbury Stevens defines greatness as never shedding his role in public, an armour against feeling." },
+      { "act": "Exhibit 3: the porcelain figure", "fromFrame": 13666, "claim": "His father's fall on the four flagstones is treated as a staffing crisis, not a dying man." },
+      { "act": "Exhibit 4: the 1923 conference", "fromFrame": 18338, "claim": "Stevens pours the port while his father dies upstairs and calls the night a triumph." },
+      { "act": "Exhibit 5: the denial", "fromFrame": 24662, "claim": "At Mortimer's Pond and to Mrs Wakefield he denies ever serving Lord Darlington." },
+      { "act": "Exhibit 6: the silver", "fromFrame": 28262, "claim": "He takes pride that his silver eased Halifax's talks with Ribbentrop, while Mosley's blackshirts visit the house." },
+      { "act": "Exhibit 7: Ruth and Sarah", "fromFrame": 32225, "claim": "Stevens dismisses the two Jewish maids without a word; Miss Kenton threatens to resign and stays out of fear." },
+      { "act": "Exhibit 8: the book in the pantry", "fromFrame": 36641, "claim": "When Miss Kenton prises the novel from his hands he shuts the door on a shared life." },
+      { "act": "Exhibit 9: Moscombe", "fromFrame": 39389, "claim": "The villagers take him for a gentleman; Harry Smith says dignity belongs to free men who vote." },
+      { "act": "Exhibit 10: the closed door and the pier", "fromFrame": 42336, "claim": "He walked past her door in 1936; in 1956 she leaves on the bus and he weeps on Weymouth pier." }
+    ]
+  }
+}
