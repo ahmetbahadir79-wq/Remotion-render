@@ -1,0 +1,13 @@
+{
+  "slug": "antifragile",
+  "status": "READY",
+  "at": "2026-12-15T13:27:30.815Z",
+  "metaSha256": "c36b1bdb1f221ee36a9b4d61c15b17d8894bfe80939c93991c1bd26381fa6d65",
+  "mdSha256": "1e87dd9d968b6254d231c57b67a8502745ca49fd95fee85e7563e43d97c46c07",
+  "cleanVttSha256": "2cf0bf46769e2abfc367bef7a44c5702fa689866e50190b97835b64413d55e15",
+  "errors": [],
+  "warnings": [
+    "TITLES PRIMARY_LACKS_CTR_ANCHOR: titles[0] is bare search-only — stack a book-specific anchor/curiosity hook after \"Antifragile Summary/Explained:\" for higher Browse CTR",
+    "HOOK_UNVERIFIED: no books/antifragile/thumbnail-check.json — run render-thumbnails.js (it checks the hook pixels in every variant)"
+  ]
+}
